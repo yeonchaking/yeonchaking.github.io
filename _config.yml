@@ -51,14 +51,14 @@ author:
       url: "https://github.com/yeonchaking"
     - label: "Blog"
       icon: "fas fa-fw fa-link"
-      url: "https://nockcha-log.tistory.com/"
+      url: "https://gtking.tistory.com/"
 
 social:
   type: "Person"
   name: "연제경"
   links:
     - "https://github.com/yeonchaking"
-    - "https://nockcha-log.tistory.com/"
+    - "https://gtking.tistory.com/"
 
 sass:
   sass_dir: _sass
